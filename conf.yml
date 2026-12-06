@@ -14,7 +14,7 @@ pageInfo:
   footer: KIHOON OS · built on Dashy · <a href="https://github.com/Lissy93/dashy" target="_blank" rel="noopener">source</a>
 
 appConfig:
-  theme: one-dark
+  theme: midnight
   layout: horizontal
   iconSize: medium
   defaultOpeningMethod: newtab
