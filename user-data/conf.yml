@@ -1,61 +1,131 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/Lissy93/dashy/master/src/utils/config/ConfigSchema.json
 ---
-# Page meta info, like heading, footer text and nav links
+# KIHOON OS — personal command center
+# Public-safe config: no personal details, only public links.
+
 pageInfo:
-  title: Dashy
-  description: Welcome to your new dashboard!
+  title: KIHOON OS
+  description: Personal Command Center
   navLinks:
-  - title: GitHub
-    path: https://github.com/Lissy93/dashy
-  - title: Documentation
-    path: https://dashy.to/docs
+    - title: GitHub
+      path: https://github.com/mynameiskey0816
+    - title: Dashy Docs
+      path: https://dashy.to/docs
+  footer: KIHOON OS · built on Dashy · <a href="https://github.com/Lissy93/dashy" target="_blank" rel="noopener">source</a>
 
-# Optional app settings and configuration
 appConfig:
-  theme: colorful
+  theme: nord-frost
+  layout: horizontal
+  iconSize: medium
+  defaultOpeningMethod: newtab
+  statusCheck: false
+  showSplashScreen: false
+  webSearch:
+    searchEngine: google
+    openUrlsDirectly: true
+    openingMethod: newtab
+    searchBangs:
+      '!n': 'https://search.naver.com/search.naver?query='
+      '!g': google
+      '!gh': 'https://github.com/search?q='
 
-# Main content - An array of sections, each containing an array of items
 sections:
-  - name: Getting Started
-    icon: fas fa-rocket
-    items:
-      - title: GitHub
-        description: Source Code, Issues and Pull Requests
-        url: https://github.com/lissy93/dashy
-        icon: si-github
-      - title: Docs
-        description: Configuring & Usage Documentation
-        provider: Dashy.to
-        icon: far fa-book
-        url: https://dashy.to/docs
-
-  - name: Support Dashy
-    icon: fas fa-heart
-    displayData:
-      itemSize: large
-    widgets:
-      - type: image
-        label: Dashy is made possible thanks to our awesome sponsors
-        options:
-          imagePath: https://readme-contribs.as93.net/sponsors/lissy93?perRow=5&shape=squircle
-    items:
-      - title: Sponsor
-        url: https://github.com/sponsors/lissy93
-        description: Sponsor @Lissy93 on GitHub to support with ongoing development of Dashy
-        icon: 🩷
-        color: '#ff78d1'
-        backgroundColor: '#c30c844a'
-
-  - name: Latest Updates
-    icon: fas fa-code-branch
+  - name: Today
+    icon: 🕒
     displayData:
       cols: 1
-      rows: 3
-      cutToHeight: true
     widgets:
-      - type: rss-feed
-        useProxy: true
+      - type: clock
         options:
-          rssUrl: https://github.com/lissy93/dashy/releases.atom
-          parseLocally: true
-          limit: 5
+          timeZone: Asia/Seoul
+          customCityName: Seoul
+          use12Hour: false
+          hideSeconds: false
+
+  - name: Work & Dev
+    icon: 💼
+    items:
+      - title: GitHub
+        description: Repositories, issues and pull requests
+        url: https://github.com/mynameiskey0816
+        icon: si-github
+      - title: Gmail
+        description: Mail
+        url: https://mail.google.com
+        icon: si-gmail
+      - title: Google Calendar
+        description: Schedule
+        url: https://calendar.google.com
+        icon: si-googlecalendar
+      - title: Google Drive
+        description: Files and documents
+        url: https://drive.google.com
+        icon: si-googledrive
+      - title: Naver Mail
+        description: Mail (naver.com)
+        url: https://mail.naver.com
+        icon: si-naver
+      - title: Notion
+        description: Notes and documents
+        url: https://www.notion.so
+        icon: si-notion
+
+  - name: Home & Life
+    icon: 🏠
+    items:
+      - title: 청약홈
+        description: 아파트 청약 공고와 접수
+        url: https://www.applyhome.co.kr
+        icon: 🏢
+      - title: LH 청약플러스
+        description: LH 공공주택 청약
+        url: https://apply.lh.or.kr
+        icon: 🏗️
+      - title: 복지로
+        description: 복지 서비스 신청
+        url: https://www.bokjiro.go.kr
+        icon: 🤝
+      - title: 정부24
+        description: 민원 발급과 신청
+        url: https://www.gov.kr
+        icon: 🇰🇷
+      - title: 쿠팡
+        description: 장보기와 주문
+        url: https://www.coupang.com
+        icon: 🛒
+      - title: 네이버페이
+        description: 결제와 포인트
+        url: https://pay.naver.com
+        icon: 💳
+
+  - name: Finance & Markets
+    icon: 📈
+    items:
+      - title: NKE · Yahoo Finance
+        description: Nike 주가와 뉴스
+        url: https://finance.yahoo.com/quote/NKE
+        icon: si-nike
+      - title: 네이버 증권
+        description: 국내·해외 시세
+        url: https://finance.naver.com
+        icon: 📊
+      - title: 토스증권
+        description: 보유 종목과 손익
+        url: https://tossinvest.com
+        icon: 💹
+
+  - name: My Repos
+    icon: 🧑‍💻
+    items:
+      - title: dashy
+        description: This dashboard
+        url: https://github.com/mynameiskey0816/dashy
+        icon: si-github
+      - title: open-saas
+        description: Open-source SaaS starter
+        url: https://github.com/mynameiskey0816/open-saas
+        icon: si-github
+      - title: actual
+        description: Actual budget
+        url: https://github.com/mynameiskey0816/actual
+        icon: si-github

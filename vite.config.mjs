@@ -48,6 +48,9 @@ function copyUserDataConfig() {
 }
 
 export default defineConfig({
+  // Set DASHY_BASE_PATH when the site is served from a sub-path,
+  // e.g. `DASHY_BASE_PATH=/dashy/ yarn build` for GitHub Pages project sites.
+  base: process.env.DASHY_BASE_PATH || '/',
   envPrefix: ['VITE_', 'DASHY_'],
   plugins: [
     vue(),
