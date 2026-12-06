@@ -39,8 +39,8 @@ sections:
         options:
           timeZone: Asia/Seoul
           customCityName: Seoul
-          use12Hour: false
-          hideSeconds: false
+          format: ko-KR-u-hc-h23
+          hideSeconds: true
 
   - name: Work & Dev
     icon: 💼
