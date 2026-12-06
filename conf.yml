@@ -101,8 +101,8 @@ sections:
   - name: Finance & Markets
     icon: 📈
     items:
-      - title: NKE · Yahoo Finance
-        description: Nike 주가와 뉴스
+      - title: NKE 주가
+        description: Yahoo Finance · 나이키 주가와 뉴스
         url: https://finance.yahoo.com/quote/NKE
         icon: si-nike
       - title: 네이버 증권
